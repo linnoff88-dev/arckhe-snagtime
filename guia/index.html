@@ -131,15 +131,15 @@
 <h2>Snag a time. Get booked.</h2>
 <p class="sub">Um app de agendamento livre (licença MIT) e self-hostable. Em vez de assinar um SaaS de booking, você roda o seu — e customiza o que quiser.</p>
 <div class="grid g3">
-<div class="card"><h3>🆓 Demo local sem credencial</h3><p>Modo gratuito com SQLite, calendário local, caixa de e-mail local e pagamentos stub. Não chama Google nem Stripe.</p></div>
+<div class="card"><h3>🆓 Demo local sem credencial</h3><p>Modo gratuito com SQLite, calendário local, caixa de e-mail local e pagamentos stub. Nêo chama Google nem Stripe.</p></div>
 <div class="card"><h3>🔗 Booking de verdade</h3><p>Tipos de evento com várias durações, disponibilidade semanal, exceções por data, buffers, antecedência mínima, janela de agendamento e links públicos com fuso horário.</p></div>
-<div class="card"><h3>🔒 Produção endurecida</h3><p>Arquitetura PostgreSQL 18 com row-level security forçada, credenciais separadas de app e worker, TLS verificado no banco e ingress autenticado.</p></div>
+<div class="card"><h3>🔒 Produçêo endurecida</h3><p>Arquitetura PostgreSQL 18 com row-level security forçada, credenciais separadas de app e worker, TLS verificado no banco e ingress autenticado.</p></div>
 </div>
 </div></section>
 <section id="fluxo"><div class="wrap">
 <span class="chip">Como funciona</span>
 <h2>Do setup ao agendamento confirmado</h2>
-<p class="sub">O fluxo do organizador até o convidado — tudo dentro da sua instalação.</p>
+<p class="sub">O fluxo do organizador até o convidado — tudo dentro da sua instalaçêo.</p>
 <div class="flow">
 <span>npm run setup</span><span class="arr">→</span>
 <span>Workspace</span><span class="arr">→</span>
@@ -147,12 +147,12 @@
 <span>Disponibilidade</span><span class="arr">→</span>
 <span>Link público</span><span class="arr">→</span>
 <span>Convidado agenda</span><span class="arr">→</span>
-<span>Confirmação por e-mail</span><span class="arr">→</span>
+<span>Confirmaçêo por e-mail</span><span class="arr">→</span>
 <span>Remarcar / cancelar</span>
 </div>
 <div class="grid g3" style="margin-top:26px">
-<div class="card"><h3>👥 Workspaces</h3><p>Cadastro, login, recuperação de senha, verificação de e-mail, membros, convites e troca de workspace.</p></div>
-<div class="card"><h3>🗓️ Agenda</h3><p>Checagem de free/busy no Google Calendar e criação do evento no calendário do organizador.</p></div>
+<div class="card"><h3>👥 Workspaces</h3><p>Cadastro, login, recuperaçêo de senha, verificaçêo de e-mail, membros, convites e troca de workspace.</p></div>
+<div class="card"><h3>🗓️ Agenda</h3><p>Checagem de free/busy no Google Calendar e criaçêo do evento no calendário do organizador.</p></div>
 <div class="card"><h3>🎨 Marca</h3><p>Branding do workspace: cor de destaque, imagem de perfil e logo enviada por upload.</p></div>
 </div>
 </div></section>
@@ -177,7 +177,7 @@
 <span class="k">cd</span> snagtime</pre>
 </div></div>
 <div class="step"><div class="b">2</div><div>
-<h3>Gerar a configuração local</h3>
+<h3>Gerar a configuraçêo local</h3>
 <p>Cria um <code>.env.local</code> ignorado pelo git, gera segredos criptográficos independentes e imprime o login da demo uma vez.</p>
 <pre><span class="k">npm run setup</span>
 
@@ -190,18 +190,18 @@
 <pre><span class="k">npm run demo:free</span>  <span class="c"># abra http://localhost:3000</span></pre>
 </div></div>
 <div class="step"><div class="b">4</div><div>
-<h3>Conferir a configuração</h3>
-<p>Valida a configuração local sem credenciais, se algo não subir como esperado.</p>
+<h3>Conferir a configuraçêo</h3>
+<p>Valida a configuraçêo local sem credenciais, se algo nêo subir como esperado.</p>
 <pre><span class="k">npm run setup:check</span></pre>
 </div></div>
 <div class="step"><div class="b">5</div><div>
 <h3>Comandos do dia a dia</h3>
-<p>Desenvolvimento, testes e build de produção.</p>
+<p>Desenvolvimento, testes e build de produçêo.</p>
 <pre><span class="k">npm run dev</span>              <span class="c"># servidor de desenvolvimento</span>
 <span class="k">npm run test</span>             <span class="c"># testes unitários e de contrato</span>
 <span class="k">npm run typecheck</span>        <span class="c"># TypeScript</span>
 <span class="k">npm run lint</span>             <span class="c"># ESLint</span>
-<span class="k">npm run build</span>            <span class="c"># build de produção do Next.js</span>
+<span class="k">npm run build</span>            <span class="c"># build de produçêo do Next.js</span>
 <span class="k">npm run ci:secret-scan</span>   <span class="c"># varre credenciais no código público</span></pre>
 </div></div>
 <div class="step"><div class="b">6</div><div>
@@ -214,7 +214,7 @@
 </div></div>
 <div class="step"><div class="b">7</div><div>
 <h3>Instalar com ajuda de IA</h3>
-<p>O repositório traz um prompt pronto para o Codex ou o Claude Code conduzirem a instalação, parando só nas etapas de conta que só você pode fazer.</p>
+<p>O repositório traz um prompt pronto para o Codex ou o Claude Code conduzirem a instalaçêo, parando só nas etapas de conta que só você pode fazer.</p>
 <pre><span class="c"># docs/AI-SETUP.md — copie o prompt do aluno e cole no assistente com:</span>
 <span class="s">https://github.com/inematds/snagtime</span></pre>
 </div></div>
@@ -225,22 +225,22 @@
 <p class="sub">O código vem inteiro. As integrações externas continuam sendo suas — e nenhuma delas é necessária para a demo local.</p>
 <table class="tbl">
 <tr><th>Recurso</th><th>O que você fornece</th><th>Precisa na demo local?</th></tr>
-<tr><td>Banco de dados</td><td>Nada para SQLite; PostgreSQL em produção</td><td>Não</td></tr>
-<tr><td>Hospedagem pública</td><td>Domínio HTTPS + serviço Node e worker de longa duração</td><td>Não</td></tr>
-<tr><td>Google Calendar</td><td>OAuth client ID e client secret</td><td>Não</td></tr>
-<tr><td>E-mail transacional</td><td>Host SMTP, usuário, senha e domínio remetente verificado</td><td>Não</td></tr>
-<tr><td>Pagamentos Stripe</td><td>Chave secreta de teste, publishable key e webhook secret</td><td>Não</td></tr>
+<tr><td>Banco de dados</td><td>Nada para SQLite; PostgreSQL em produçêo</td><td>Nêo</td></tr>
+<tr><td>Hospedagem pública</td><td>Domínio HTTPS + serviço Node e worker de longa duraçêo</td><td>Nêo</td></tr>
+<tr><td>Google Calendar</td><td>OAuth client ID e client secret</td><td>Nêo</td></tr>
+<tr><td>E-mail transacional</td><td>Host SMTP, usuário, senha e domínio remetente verificado</td><td>Nêo</td></tr>
+<tr><td>Pagamentos Stripe</td><td>Chave secreta de teste, publishable key e webhook secret</td><td>Nêo</td></tr>
 </table>
-<p class="sub" style="margin-top:22px">Callback URLs, variáveis de ambiente e verificação: <code>docs/INTEGRATION-SETUP.md</code>. Deploy público: <code>docs/DEPLOYMENT.md</code>.</p>
+<p class="sub" style="margin-top:22px">Callback URLs, variáveis de ambiente e verificaçêo: <code>docs/INTEGRATION-SETUP.md</code>. Deploy público: <code>docs/DEPLOYMENT.md</code>.</p>
 </div></section>
 <section id="roadmap"><div class="wrap">
 <span class="chip">Status</span>
 <h2>Onde o projeto está</h2>
 <p class="sub">Honestidade sobre o que é demo e o que é caminho avançado de self-hosting.</p>
-<div class="phase"><div class="tag">Pronto</div><div class="d"><strong>Demo local gratuita</strong><span>SQLite, adaptador de calendário local, caixa de e-mail local e pagamentos stub — para demos, desenvolvimento e experimentação pessoal.</span></div></div>
-<div class="phase"><div class="tag">Pronto</div><div class="d"><strong>Integrações reais</strong><span>Google Calendar (free/busy + criação de evento), SMTP e Stripe Checkout em modo teste, incluindo webhook de confirmação e reembolso.</span></div></div>
-<div class="phase"><div class="tag">Avançado</div><div class="d"><strong>Produção self-hosted</strong><span>PostgreSQL 18 com RLS forçada, credenciais separadas, TLS verificado e ingress autenticado. Precisa de VPS ou plataforma de containers — Vercel e ChatGPT Sites não servem, pelo worker de longa duração.</span></div></div>
-<div class="phase"><div class="tag">Fora</div><div class="d"><strong>Stripe em modo live</strong><span>Esta versão rejeita chaves de modo live de propósito. Não anuncie como processador de pagamentos real sem implementar e auditar o suporte a live mode.</span></div></div>
+<div class="phase"><div class="tag">Pronto</div><div class="d"><strong>Demo local gratuita</strong><span>SQLite, adaptador de calendário local, caixa de e-mail local e pagamentos stub — para demos, desenvolvimento e experimentaçêo pessoal.</span></div></div>
+<div class="phase"><div class="tag">Pronto</div><div class="d"><strong>Integrações reais</strong><span>Google Calendar (free/busy + criaçêo de evento), SMTP e Stripe Checkout em modo teste, incluindo webhook de confirmaçêo e reembolso.</span></div></div>
+<div class="phase"><div class="tag">Avançado</div><div class="d"><strong>Produçêo self-hosted</strong><span>PostgreSQL 18 com RLS forçada, credenciais separadas, TLS verificado e ingress autenticado. Precisa de VPS ou plataforma de containers — Vercel e ChatGPT Sites nêo servem, pelo worker de longa duraçêo.</span></div></div>
+<div class="phase"><div class="tag">Fora</div><div class="d"><strong>Stripe em modo live</strong><span>Esta versêo rejeita chaves de modo live de propósito. Nêo anuncie como processador de pagamentos real sem implementar e auditar o suporte a live mode.</span></div></div>
 </div></section>
 <footer>
 <div class="wrap">
