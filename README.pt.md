@@ -13,7 +13,7 @@
 
 ## ðŸ“– Guia de uso
 
-Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-snagtime/guia/**
 
 ## What SnagTime does
 

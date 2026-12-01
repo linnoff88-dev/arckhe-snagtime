@@ -1,6 +1,6 @@
-**Idiomas:** [Português](README.pt.md) · [English](README.en.md) · [Español](README.es.md)
+[![arckhe-snagtime — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-snagtime/)
 
-**ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
+**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 <div align="center">
   <img src="apps/web/public/snagtime-logo.svg" alt="SnagTime" width="305" />
@@ -9,9 +9,9 @@
   <p>A free, self-hostable scheduling app for availability, booking links, calendar sync, email notifications, and test payments.</p>
 </div>
 
-## ðŸ“– Guia de uso
+## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-snagtime/guia/**
 
 ## What SnagTime does
 
@@ -165,7 +165,3 @@ Issues and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
 ## License
 
 SnagTime is available under the [MIT License](LICENSE).
-
----
-
-Projeto  - ARCKHÉe
