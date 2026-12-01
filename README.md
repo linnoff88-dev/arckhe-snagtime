@@ -1,3 +1,5 @@
+**Idiomas:** [Português](README.pt.md) · [English](README.en.md) · [Español](README.es.md)
+
 **ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
 
 <div align="center">

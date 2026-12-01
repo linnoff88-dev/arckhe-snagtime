@@ -7,7 +7,7 @@
     "type": "git",
     "url": "https://github.com/nateherkai/snagtime.git"
   },
-  "bugs": "https://github.com/nateherkai/snagtime/issues",
+  "bugs": "https://github.com/nateherkai/arckhe-snagtime/issues",
   "homepage": "https://github.com/nateherkai/snagtime#readme",
   "type": "module",
   "workspaces": [
@@ -16,10 +16,10 @@
   "scripts": {
     "setup": "node scripts/setup-local.mjs",
     "setup:check": "node scripts/demo-check.mjs --free",
-    "dev": "dotenv -e .env.local -- npm run dev --workspace @snagtime/web",
+    "dev": "dotenv -e .env.local -- npm run dev --workspace @arckhe-snagtime/web",
     "dev:persistent": "node scripts/dev-persistent.mjs",
     "dev:persistent:stop": "node scripts/dev-persistent.mjs --stop",
-    "build": "npm run build --workspace @snagtime/web",
+    "build": "npm run build --workspace @arckhe-snagtime/web",
     "worker:build": "node scripts/build-worker.mjs",
     "worker:start": "node dist/worker.mjs",
     "prod:check": "node scripts/production-config.mjs runtime",
@@ -43,7 +43,7 @@
     "ci:postgres-reconcile": "node scripts/postgres-reconcile.mjs",
     "source:inventory": "node scripts/source-inventory.mjs",
     "release:stage": "node scripts/stage-public-release.mjs",
-    "start": "npm run start --workspace @snagtime/web",
+    "start": "npm run start --workspace @arckhe-snagtime/web",
     "lint": "eslint apps/web",
     "typecheck": "tsc --project apps/web/tsconfig.json --noEmit",
     "test": "vitest run",
