@@ -1,4 +1,4 @@
-[![arckhe-snagtime — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-snagtime/)
+[![arckhe-snagtime — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-snagtime/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
